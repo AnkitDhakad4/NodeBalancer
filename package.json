@@ -1,0 +1,18 @@
+{
+  "name": "infollion-load-balancer",
+  "version": "1.0.0",
+  "description": "Backend load balancer assignment with sticky IP routing, health checks, metrics, weights, and rate limiting.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "load-balancer",
+    "nodejs",
+    "assignment"
+  ],
+  "author": "",
+  "license": "MIT"
+}
